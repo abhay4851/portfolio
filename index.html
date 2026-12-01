@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dark Mood Portfolio</title>
+
+  <!-- Google Font (optional) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ================= NAV ================= -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="#hero" class="logo">My<span>Portfolio</span></a>
+
+      <ul class="nav-links">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section id="hero" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-inner container">
+      <div class="hero-text">
+        <p class="hero-eyebrow"><i class="fa-solid fa-code"></i> Portfolio</p>
+        <h1>Hi, I'm <span>Abhay Raj</span></h1>
+        <h2>Full-Stack Developer & Problem Solver</h2>
+        <p class="hero-desc">
+          I build fast, scalable web apps with a focus on clean code, subtle motion,
+          and immersive dark UI experiences.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fa-solid fa-rocket"></i> View Projects
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <i class="fa-regular fa-envelope"></i> Contact Me
+          </a>
+        </div>
+
+        <div class="hero-social">
+          <a href="https://github.com/abhay4851"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/abhay-raj-313200182?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-x-twitter"></i></a>
+          <a href="https://www.instagram.com/abhaykumar.gv/"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-avatar">
+        <div class="avatar-circle">
+          <!-- Replace with your photo -->
+          <img src="abhay.jpg" alt="Profile" />
+        </div>
+        <div class="avatar-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-icon"><i class="fa-solid fa-layer-group"></i></span>
+        <h2>Skills</h2>
+        <p>Technologies I use to craft digital experiences.</p>
+      </div>
+
+      <div class="chips">
+        <span class="chip chip-red">C</span>
+        <span class="chip chip-orange">Java</span>
+        <span class="chip chip-red">HTML5</span>
+        <span class="chip chip-orange">CSS3</span>
+        <span class="chip chip-red">JavaScript</span>
+        <span class="chip chip-orange">React</span>
+        <span class="chip chip-red">Node.js</span>
+        <span class="chip chip-orange">MongoDB</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-icon"><i class="fa-solid fa-briefcase"></i></span>
+        <h2>Work Experience</h2>
+        <p>A snapshot of my professional journey so far.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-line"></div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <p class="timeline-date">2023 — Present</p>
+            <h3>Full-Stack Developer</h3>
+            <p class="timeline-company">Awesome Tech Co.</p>
+            <p>
+              Building and maintaining modern web apps using MERN stack, optimizing UI performance,
+              and shipping features that users actually love.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <p class="timeline-date">2021 — 2023</p>
+            <h3>Frontend Developer</h3>
+            <p class="timeline-company">Creative Studio</p>
+            <p>
+              Crafted responsive UIs, implemented animations, and collaborated closely with designers
+              to bring moody, cinematic web layouts to life.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION ================= -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+        <h2>Education</h2>
+        <p>Where I picked up the fundamentals (and some bad coffee habits).</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-line"></div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <p class="timeline-date">2019 — 2023</p>
+            <h3>Bachelor of Technology in CSE</h3>
+            <p class="timeline-company">Your University Name</p>
+            <p>
+              Focus on algorithms, software engineering, and real-world web development projects.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-icon"><i class="fa-solid fa-folder-open"></i></span>
+        <h2>Projects</h2>
+        <p>Selected work that represents my style and problem-solving approach.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="project-card">
+          <div class="project-img">
+            <img src="https://via.placeholder.com/400x220.png?text=Project+1" alt="Project 1" />
+          </div>
+          <div class="project-body">
+            <h3>Flexfolio</h3>
+            <p>
+              Dynamic portfolio builder web app with live preview, custom themes, and one-click shareable links.
+            </p>
+            <div class="project-tags">
+              <span>MERN</span><span>Tailwind</span><span>JWT</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img">
+            <img src="https://via.placeholder.com/400x220.png?text=Project+2" alt="Project 2" />
+          </div>
+          <div class="project-body">
+            <h3>Blog Sphere</h3>
+            <p>
+              Minimal blogging platform with markdown support, dark mode, and role-based access control.
+            </p>
+            <div class="project-tags">
+              <span>React</span><span>Express</span><span>MongoDB</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img">
+            <img src="https://via.placeholder.com/400x220.png?text=Project+3" alt="Project 3" />
+          </div>
+          <div class="project-body">
+            <h3>DSA Visualizer</h3>
+            <p>
+              Interactive algorithm visualizer for sorting and searching, designed for students learning DSA.
+            </p>
+            <div class="project-tags">
+              <span>JavaScript</span><span>Canvas</span><span>Algorithms</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="section">
+    <div class="container contact-wrapper">
+      <div class="section-header align-left">
+        <span class="section-icon"><i class="fa-regular fa-paper-plane"></i></span>
+        <h2>Contact</h2>
+        <p>Have a project, opportunity, or just want to say hi?</p>
+      </div>
+
+      <div class="contact-grid">
+        <form class="contact-form">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Your Name" />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="you@example.com" />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Tell me about your idea..."></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">
+            <i class="fa-regular fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+
+        <div class="contact-info">
+          <h3>Let’s build something impressive.</h3>
+          <p>
+            I’m open to freelance work, internships, collaborations and hackathon teams.
+            I usually reply within 24 hours.
+          </p>
+          <ul>
+            <li><i class="fa-solid fa-location-dot"></i> Nawada Bihar, India</li>
+            <li><i class="fa-solid fa-phone"></i> +91-7991143583</li>
+            <li><i class="fa-regular fa-envelope"></i> abhaykumar.gv@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com/abhaykumar.gv/"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
